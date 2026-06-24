@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Runtime data
+*.db
+*.xlsx
+*.xls
+
+# Environment
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+*_last_*.txt
+
+# Temp scripts
+scripts/_tmp_*.py
+scripts/_check_*.py
+scripts/_test_*.py
+scripts/*.txt

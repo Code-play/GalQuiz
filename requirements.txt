@@ -1,0 +1,2 @@
+# GalRAG engine uses only Python standard library — no third-party deps required.
+# Python ≥ 3.10 recommended.
